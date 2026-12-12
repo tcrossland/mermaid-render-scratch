@@ -1,0 +1,27 @@
+name: measure
+
+on:
+  schedule:
+    - cron: "0 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      - name: Install Chromium
+        run: uv run scripts/measure.py --install --with-deps
+      - name: Measure the README's charts
+        run: uv run scripts/measure.py
+      - name: Publish the table
+        run: cat results/results.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: results
+          path: results/

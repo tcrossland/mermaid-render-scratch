@@ -1,0 +1,322 @@
+{
+ "url": "https://github.com/tcrossland/mermaid-render-scratch",
+ "date": "2026-12-12",
+ "widths": [
+  1280,
+  375
+ ],
+ "charts": [
+  {
+   "index": 1,
+   "heading": "1. TB chain, 3 nodes",
+   "natural_w": 248,
+   "natural_h": 340,
+   "drawn": [
+    {
+     "width": 1280,
+     "content_width": 838,
+     "frame_w": 838,
+     "frame_h": 340,
+     "svg_w": 248,
+     "svg_h": 340.0
+    },
+    {
+     "width": 375,
+     "content_width": 309,
+     "frame_w": 309,
+     "frame_h": 340,
+     "svg_w": 248,
+     "svg_h": 340.0
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "heading": "2. TB chain, 5 nodes",
+   "natural_w": 248,
+   "natural_h": 536,
+   "drawn": [
+    {
+     "width": 1280,
+     "content_width": 838,
+     "frame_w": 838,
+     "frame_h": 536,
+     "svg_w": 248,
+     "svg_h": 536.0
+    },
+    {
+     "width": 375,
+     "content_width": 309,
+     "frame_w": 309,
+     "frame_h": 536,
+     "svg_w": 248,
+     "svg_h": 536.0
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "heading": "3. TB chain, 8 nodes",
+   "natural_w": 248,
+   "natural_h": 830,
+   "drawn": [
+    {
+     "width": 1280,
+     "content_width": 838,
+     "frame_w": 838,
+     "frame_h": 830,
+     "svg_w": 248,
+     "svg_h": 830.0
+    },
+    {
+     "width": 375,
+     "content_width": 309,
+     "frame_w": 309,
+     "frame_h": 830,
+     "svg_w": 248,
+     "svg_h": 830.0
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "heading": "4. TB chain, 12 nodes",
+   "natural_w": 248,
+   "natural_h": 1222,
+   "drawn": [
+    {
+     "width": 1280,
+     "content_width": 838,
+     "frame_w": 838,
+     "frame_h": 1222,
+     "svg_w": 248,
+     "svg_h": 1222.0
+    },
+    {
+     "width": 375,
+     "content_width": 309,
+     "frame_w": 309,
+     "frame_h": 1222,
+     "svg_w": 248,
+     "svg_h": 1222.0
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "heading": "5. TB chain, 20 nodes",
+   "natural_w": 248,
+   "natural_h": 2006,
+   "drawn": [
+    {
+     "width": 1280,
+     "content_width": 838,
+     "frame_w": 838,
+     "frame_h": 2006,
+     "svg_w": 248,
+     "svg_h": 2006.0
+    },
+    {
+     "width": 375,
+     "content_width": 309,
+     "frame_w": 309,
+     "frame_h": 2006,
+     "svg_w": 248,
+     "svg_h": 2006.0
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "heading": "6. LR chain, 3 nodes",
+   "natural_w": 652,
+   "natural_h": 144,
+   "drawn": [
+    {
+     "width": 1280,
+     "content_width": 838,
+     "frame_w": 838,
+     "frame_h": 180,
+     "svg_w": 652,
+     "svg_h": 144.0
+    },
+    {
+     "width": 375,
+     "content_width": 309,
+     "frame_w": 309,
+     "frame_h": 180,
+     "svg_w": 309,
+     "svg_h": 68.24539877300613
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "heading": "7. LR chain, 5 nodes",
+   "natural_w": 1056,
+   "natural_h": 144,
+   "drawn": [
+    {
+     "width": 1280,
+     "content_width": 838,
+     "frame_w": 838,
+     "frame_h": 180,
+     "svg_w": 838,
+     "svg_h": 114.27272727272727
+    },
+    {
+     "width": 375,
+     "content_width": 309,
+     "frame_w": 309,
+     "frame_h": 180,
+     "svg_w": 309,
+     "svg_h": 42.13636363636363
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "heading": "8. LR chain, 8 nodes",
+   "natural_w": 1662,
+   "natural_h": 144,
+   "drawn": [
+    {
+     "width": 1280,
+     "content_width": 838,
+     "frame_w": 838,
+     "frame_h": 180,
+     "svg_w": 838,
+     "svg_h": 72.60649819494584
+    },
+    {
+     "width": 375,
+     "content_width": 309,
+     "frame_w": 309,
+     "frame_h": 180,
+     "svg_w": 309,
+     "svg_h": 26.772563176895307
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "heading": "9. LR chain, 12 nodes",
+   "natural_w": 2470,
+   "natural_h": 144,
+   "drawn": [
+    {
+     "width": 1280,
+     "content_width": 838,
+     "frame_w": 838,
+     "frame_h": 180,
+     "svg_w": 838,
+     "svg_h": 48.85506072874494
+    },
+    {
+     "width": 375,
+     "content_width": 309,
+     "frame_w": 309,
+     "frame_h": 180,
+     "svg_w": 309,
+     "svg_h": 18.014574898785426
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "heading": "10. LR chain, 6 nodes, long labels",
+   "natural_w": 1258,
+   "natural_h": 168,
+   "drawn": [
+    {
+     "width": 1280,
+     "content_width": 838,
+     "frame_w": 838,
+     "frame_h": 180,
+     "svg_w": 838,
+     "svg_h": 111.91096979332274
+    },
+    {
+     "width": 375,
+     "content_width": 309,
+     "frame_w": 309,
+     "frame_h": 180,
+     "svg_w": 309,
+     "svg_h": 41.26550079491256
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "heading": "11. TB chain, 6 nodes, long labels",
+   "natural_w": 248,
+   "natural_h": 778,
+   "drawn": [
+    {
+     "width": 1280,
+     "content_width": 838,
+     "frame_w": 838,
+     "frame_h": 778,
+     "svg_w": 248,
+     "svg_h": 778.0
+    },
+    {
+     "width": 375,
+     "content_width": 309,
+     "frame_w": 309,
+     "frame_h": 778,
+     "svg_w": 248,
+     "svg_h": 778.0
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "heading": "12. TB tree, 4 children x 2 leaves",
+   "natural_w": 1662,
+   "natural_h": 340,
+   "drawn": [
+    {
+     "width": 1280,
+     "content_width": 838,
+     "frame_w": 838,
+     "frame_h": 180,
+     "svg_w": 838,
+     "svg_h": 171.43200962695548
+    },
+    {
+     "width": 375,
+     "content_width": 309,
+     "frame_w": 309,
+     "frame_h": 180,
+     "svg_w": 309,
+     "svg_h": 63.2129963898917
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "heading": "13. LR tree, 4 children x 2 leaves",
+   "natural_w": 652,
+   "natural_h": 830,
+   "drawn": [
+    {
+     "width": 1280,
+     "content_width": 838,
+     "frame_w": 838,
+     "frame_h": 830,
+     "svg_w": 652,
+     "svg_h": 830.0
+    },
+    {
+     "width": 375,
+     "content_width": 309,
+     "frame_w": 309,
+     "frame_h": 393.34375,
+     "svg_w": 309,
+     "svg_h": 393.3588957055215
+    }
+   ]
+  }
+ ]
+}
