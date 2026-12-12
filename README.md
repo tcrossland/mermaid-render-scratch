@@ -2,7 +2,7 @@
 
 Status: the charts are finished; I re-run the measurement monthly with a scheduled workflow.
 
-Does GitHub crop a tall or wide Mermaid chart in a README? It doesn't. This repo holds 13 test flowcharts, measured at a desktop width (1280 px) and a phone width (375 px). GitHub gives each chart a frame as wide as the page's content area and as tall as the chart is drawn, never shorter than 180 px. A chart wider than the frame is scaled down to fit it, so width, not height, decides whether a chart can be read on a phone.
+Does GitHub crop a tall or wide Mermaid chart in a README? It doesn't. This repo holds 14 test flowcharts, measured at a desktop width (1280 px) and a phone width (375 px). GitHub gives each chart a frame as wide as the page's content area and as tall as the chart is drawn, never shorter than 180 px. A chart wider than the frame is scaled down to fit it, so width, not height, decides whether a chart can be read on a phone.
 
 ## What GitHub did
 
@@ -23,12 +23,13 @@ Measured on 2026-12-12 on macOS, in Playwright's headless Chromium, signed out, 
 | 11. TB chain, 6 nodes, long labels | 248 × 778 | 1.0, 778 | 1.0, 778 |
 | 12. TB tree, 4 children × 2 leaves | 1662 × 340 | 0.5, 180 | 0.19, 180 |
 | 13. LR tree, 4 children × 2 leaves | 652 × 830 | 1.0, 830 | 0.47, 393 |
+| 14. TB chain, 60 nodes | 248 × 5926 | 1.0, 5926 | 1.0, 5926 |
 
 Mermaid draws each chart in the reader's browser, with the reader's fonts, so a chart with long labels can come out a different height elsewhere. The same measurement on Ubuntu, in the monthly workflow, gave chart 11 a height of 754 px: its font fits "Build the first cut" on one line instead of two.
 
 What the table shows:
 
-- **Height is never capped.** Every top-to-bottom chain is 248 px wide, narrow enough for a phone, so it is drawn at full size at both widths: the 20-node chain is 2006 px tall on both.
+- **Height is never capped.** Every top-to-bottom chain is 248 px wide, narrow enough for a phone, so it is drawn at full size at both widths: the 60-node chain is 5926 px tall on both.
 - **Width is what shrinks a chart.** A chart wider than the content area is scaled down to fit it. The 12-node left-to-right chain is drawn at a third of its size on a desktop and an eighth on a phone, where it is 18 px tall.
 - **The frame is never shorter than 180 px.** The frame follows the drawn height, so a scaled-down chart sits in a 180 px frame with empty space below it.
 
@@ -328,6 +329,77 @@ flowchart LR
 ```
 
 End of chart 13.
+
+### 14. TB chain, 60 nodes
+
+```mermaid
+---
+config:
+  layout: dagre
+---
+flowchart TB
+  s1[Step 1] --> s2[Step 2]
+  s2[Step 2] --> s3[Step 3]
+  s3[Step 3] --> s4[Step 4]
+  s4[Step 4] --> s5[Step 5]
+  s5[Step 5] --> s6[Step 6]
+  s6[Step 6] --> s7[Step 7]
+  s7[Step 7] --> s8[Step 8]
+  s8[Step 8] --> s9[Step 9]
+  s9[Step 9] --> s10[Step 10]
+  s10[Step 10] --> s11[Step 11]
+  s11[Step 11] --> s12[Step 12]
+  s12[Step 12] --> s13[Step 13]
+  s13[Step 13] --> s14[Step 14]
+  s14[Step 14] --> s15[Step 15]
+  s15[Step 15] --> s16[Step 16]
+  s16[Step 16] --> s17[Step 17]
+  s17[Step 17] --> s18[Step 18]
+  s18[Step 18] --> s19[Step 19]
+  s19[Step 19] --> s20[Step 20]
+  s20[Step 20] --> s21[Step 21]
+  s21[Step 21] --> s22[Step 22]
+  s22[Step 22] --> s23[Step 23]
+  s23[Step 23] --> s24[Step 24]
+  s24[Step 24] --> s25[Step 25]
+  s25[Step 25] --> s26[Step 26]
+  s26[Step 26] --> s27[Step 27]
+  s27[Step 27] --> s28[Step 28]
+  s28[Step 28] --> s29[Step 29]
+  s29[Step 29] --> s30[Step 30]
+  s30[Step 30] --> s31[Step 31]
+  s31[Step 31] --> s32[Step 32]
+  s32[Step 32] --> s33[Step 33]
+  s33[Step 33] --> s34[Step 34]
+  s34[Step 34] --> s35[Step 35]
+  s35[Step 35] --> s36[Step 36]
+  s36[Step 36] --> s37[Step 37]
+  s37[Step 37] --> s38[Step 38]
+  s38[Step 38] --> s39[Step 39]
+  s39[Step 39] --> s40[Step 40]
+  s40[Step 40] --> s41[Step 41]
+  s41[Step 41] --> s42[Step 42]
+  s42[Step 42] --> s43[Step 43]
+  s43[Step 43] --> s44[Step 44]
+  s44[Step 44] --> s45[Step 45]
+  s45[Step 45] --> s46[Step 46]
+  s46[Step 46] --> s47[Step 47]
+  s47[Step 47] --> s48[Step 48]
+  s48[Step 48] --> s49[Step 49]
+  s49[Step 49] --> s50[Step 50]
+  s50[Step 50] --> s51[Step 51]
+  s51[Step 51] --> s52[Step 52]
+  s52[Step 52] --> s53[Step 53]
+  s53[Step 53] --> s54[Step 54]
+  s54[Step 54] --> s55[Step 55]
+  s55[Step 55] --> s56[Step 56]
+  s56[Step 56] --> s57[Step 57]
+  s57[Step 57] --> s58[Step 58]
+  s58[Step 58] --> s59[Step 59]
+  s59[Step 59] --> s60[Step 60]
+```
+
+End of chart 14.
 
 ## Licence
 
