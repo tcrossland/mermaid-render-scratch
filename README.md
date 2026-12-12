@@ -6,7 +6,7 @@ Does GitHub crop a tall or wide Mermaid chart in a README? It doesn't. This repo
 
 ## What GitHub did
 
-Measured on 2026-12-12 in a signed-out browser with [`scripts/measure.py`](scripts/measure.py). The content area was 838 px wide at 1280 px and 309 px wide at 375 px. Scale is the drawn width over the natural width; the frame is the height of the box GitHub draws the chart in.
+Measured on 2026-12-12 on macOS, in Playwright's headless Chromium, signed out, with [`scripts/measure.py`](scripts/measure.py). The content area was 838 px wide at 1280 px and 309 px wide at 375 px. Scale is the drawn width over the natural width; the frame is the height of the box GitHub draws the chart in. `TB` and `LR` are a flowchart's direction, top to bottom or left to right.
 
 | Chart | Natural size | 1280 px: scale, frame | 375 px: scale, frame |
 |---|---|---|---|
@@ -23,6 +23,8 @@ Measured on 2026-12-12 in a signed-out browser with [`scripts/measure.py`](scrip
 | 11. TB chain, 6 nodes, long labels | 248 × 778 | 1.0, 778 | 1.0, 778 |
 | 12. TB tree, 4 children × 2 leaves | 1662 × 340 | 0.5, 180 | 0.19, 180 |
 | 13. LR tree, 4 children × 2 leaves | 652 × 830 | 1.0, 830 | 0.47, 393 |
+
+Mermaid draws each chart in the reader's browser, with the reader's fonts, so a chart with long labels can come out a different height elsewhere. The same measurement on Ubuntu, in the monthly workflow, gave chart 11 a height of 754 px: its font fits "Build the first cut" on one line instead of two.
 
 What the table shows:
 
@@ -62,7 +64,7 @@ uv run scripts/measure.py --install
 uv run scripts/measure.py
 ```
 
-The first command installs the browser Playwright drives; the second writes `results/results.md`, `results/results.json` and `results/screens/`. Pass `--url` to measure another repo's README and `--widths` to change the widths. The [measure workflow](.github/workflows/measure.yml) runs the script on the first of each month and publishes the table in the run's summary.
+The first command installs the browser for [Playwright](https://playwright.dev/), the browser automation library the script uses; the second writes `results/results.md`, `results/results.json` and `results/screens/`. Pass `--url` to measure another repo's README and `--widths` to change the widths. The [measure workflow](.github/workflows/measure.yml) runs the script on the first of each month and publishes the table in the run's summary.
 
 ## The test charts
 
@@ -326,3 +328,7 @@ flowchart LR
 ```
 
 End of chart 13.
+
+## Licence
+
+The script and the workflow (`scripts/` and `.github/`) are under the [MIT licence](LICENSE). The README, the charts and `results/` are under [CC BY 4.0](LICENSE-CC-BY-4.0.txt).
