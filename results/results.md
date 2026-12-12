@@ -1,4 +1,4 @@
-Measured 2026-12-12 from <https://github.com/tcrossland/mermaid-render-scratch/tree/feat/taller-chart>, signed out, with `scripts/measure.py`.
+Measured 2026-12-12 from <https://github.com/tcrossland/mermaid-render-scratch>, signed out, with `scripts/measure.py`.
 
 | Chart | Natural size | At 1280 px: drawn (scale), frame height | At 375 px: drawn (scale), frame height |
 |---|---|---|---|
