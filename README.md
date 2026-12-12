@@ -328,3 +328,7 @@ flowchart LR
 ```
 
 End of chart 13.
+
+## Licence
+
+The script and the workflow (`scripts/` and `.github/`) are under the [MIT licence](LICENSE). The README, the charts and `results/` are under [CC BY 4.0](LICENSE-CC-BY-4.0.txt).
