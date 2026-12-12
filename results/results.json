@@ -1,5 +1,5 @@
 {
- "url": "https://github.com/tcrossland/mermaid-render-scratch",
+ "url": "https://github.com/tcrossland/mermaid-render-scratch/tree/feat/taller-chart",
  "date": "2026-12-12",
  "widths": [
   1280,
@@ -272,7 +272,7 @@
   },
   {
    "index": 12,
-   "heading": "12. TB tree, 4 children x 2 leaves",
+   "heading": "12. TB tree, 4 children \u00d7 2 leaves",
    "natural_w": 1662,
    "natural_h": 340,
    "drawn": [
@@ -296,7 +296,7 @@
   },
   {
    "index": 13,
-   "heading": "13. LR tree, 4 children x 2 leaves",
+   "heading": "13. LR tree, 4 children \u00d7 2 leaves",
    "natural_w": 652,
    "natural_h": 830,
    "drawn": [
@@ -315,6 +315,30 @@
      "frame_h": 393.34375,
      "svg_w": 309,
      "svg_h": 393.3588957055215
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "heading": "14. TB chain, 60 nodes",
+   "natural_w": 248,
+   "natural_h": 5926,
+   "drawn": [
+    {
+     "width": 1280,
+     "content_width": 838,
+     "frame_w": 838,
+     "frame_h": 5926,
+     "svg_w": 248,
+     "svg_h": 5926.0
+    },
+    {
+     "width": 375,
+     "content_width": 309,
+     "frame_w": 309,
+     "frame_h": 5926,
+     "svg_w": 248,
+     "svg_h": 5926.0
     }
    ]
   }
