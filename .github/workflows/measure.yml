@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "0 6 1 * *"
   workflow_dispatch:
+  # Temporary: lets the workflow run before it reaches main. Remove before merging.
+  push:
+    branches: [feat/measure-chart-sizes]
 
 permissions:
   contents: read
