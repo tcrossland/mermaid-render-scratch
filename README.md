@@ -329,6 +329,77 @@ flowchart LR
 
 End of chart 13.
 
+### 14. TB chain, 60 nodes
+
+```mermaid
+---
+config:
+  layout: dagre
+---
+flowchart TB
+  s1[Step 1] --> s2[Step 2]
+  s2[Step 2] --> s3[Step 3]
+  s3[Step 3] --> s4[Step 4]
+  s4[Step 4] --> s5[Step 5]
+  s5[Step 5] --> s6[Step 6]
+  s6[Step 6] --> s7[Step 7]
+  s7[Step 7] --> s8[Step 8]
+  s8[Step 8] --> s9[Step 9]
+  s9[Step 9] --> s10[Step 10]
+  s10[Step 10] --> s11[Step 11]
+  s11[Step 11] --> s12[Step 12]
+  s12[Step 12] --> s13[Step 13]
+  s13[Step 13] --> s14[Step 14]
+  s14[Step 14] --> s15[Step 15]
+  s15[Step 15] --> s16[Step 16]
+  s16[Step 16] --> s17[Step 17]
+  s17[Step 17] --> s18[Step 18]
+  s18[Step 18] --> s19[Step 19]
+  s19[Step 19] --> s20[Step 20]
+  s20[Step 20] --> s21[Step 21]
+  s21[Step 21] --> s22[Step 22]
+  s22[Step 22] --> s23[Step 23]
+  s23[Step 23] --> s24[Step 24]
+  s24[Step 24] --> s25[Step 25]
+  s25[Step 25] --> s26[Step 26]
+  s26[Step 26] --> s27[Step 27]
+  s27[Step 27] --> s28[Step 28]
+  s28[Step 28] --> s29[Step 29]
+  s29[Step 29] --> s30[Step 30]
+  s30[Step 30] --> s31[Step 31]
+  s31[Step 31] --> s32[Step 32]
+  s32[Step 32] --> s33[Step 33]
+  s33[Step 33] --> s34[Step 34]
+  s34[Step 34] --> s35[Step 35]
+  s35[Step 35] --> s36[Step 36]
+  s36[Step 36] --> s37[Step 37]
+  s37[Step 37] --> s38[Step 38]
+  s38[Step 38] --> s39[Step 39]
+  s39[Step 39] --> s40[Step 40]
+  s40[Step 40] --> s41[Step 41]
+  s41[Step 41] --> s42[Step 42]
+  s42[Step 42] --> s43[Step 43]
+  s43[Step 43] --> s44[Step 44]
+  s44[Step 44] --> s45[Step 45]
+  s45[Step 45] --> s46[Step 46]
+  s46[Step 46] --> s47[Step 47]
+  s47[Step 47] --> s48[Step 48]
+  s48[Step 48] --> s49[Step 49]
+  s49[Step 49] --> s50[Step 50]
+  s50[Step 50] --> s51[Step 51]
+  s51[Step 51] --> s52[Step 52]
+  s52[Step 52] --> s53[Step 53]
+  s53[Step 53] --> s54[Step 54]
+  s54[Step 54] --> s55[Step 55]
+  s55[Step 55] --> s56[Step 56]
+  s56[Step 56] --> s57[Step 57]
+  s57[Step 57] --> s58[Step 58]
+  s58[Step 58] --> s59[Step 59]
+  s59[Step 59] --> s60[Step 60]
+```
+
+End of chart 14.
+
 ## Licence
 
 The script and the workflow (`scripts/` and `.github/`) are under the [MIT licence](LICENSE). The README, the charts and `results/` are under [CC BY 4.0](LICENSE-CC-BY-4.0.txt).
